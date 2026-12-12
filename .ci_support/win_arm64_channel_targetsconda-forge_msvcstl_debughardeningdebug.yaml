@@ -1,0 +1,21 @@
+c_compiler:
+- vs
+c_compiler_version:
+- '2026'
+c_stdlib:
+- vs
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge msvcstl_debug
+cxx_compiler:
+- vs
+cxx_compiler_version:
+- '2026'
+hardening:
+- debug
+target_platform:
+- win-arm64
+zip_keys:
+- - hardening
+  - channel_targets
