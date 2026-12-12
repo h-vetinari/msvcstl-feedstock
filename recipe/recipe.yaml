@@ -18,7 +18,7 @@ source:
     sha256: 1abfe848c60e409b88b3a7f4f592e2c0dad7a1e2798197dedf623588a77585a6
   - target_directory: llvm-project
     url: https://github.com/llvm/llvm-project/archive/58f4da463e5b3cd3531cace17cc3f2d8d860964e.tar.gz
-    sha256: 11d18604acef9116f0683ad5c532ed83a96c628cd3ece868cd7c47d71083739c
+    sha256: cc22a6bf8f7f719eca123d2197c60a62b7f00f8cf33f4cd010b66f68ad645710
 
 build:
   number: 0

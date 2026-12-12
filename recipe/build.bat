@@ -4,7 +4,7 @@ setlocal enabledelayedexpansion
 
 set target_architecture=x64
 set target_folder=amd64
-if %host_platform% == "win-arm64" (
+if "%host_platform%" == "win-arm64" (
     set target_architecture=arm64
     set target_folder=arm64
 )
